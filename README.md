@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # R Package "invivoPKfit" <img src="man/figures/logo.png" align="right" height="138" alt="" />
 
 invivoPKfit estimates the most likely parameter values for models describing the 
